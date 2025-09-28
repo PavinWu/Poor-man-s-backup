@@ -46,6 +46,4 @@ Settled with NTFS:
 - Because it's journaled - to minimise risk of data gone when there's a powerloss.
 - Seems best supported across operating systems
   - for macOS, use https://github.com/macos-fuse-t/fuse-t
-  - for Linux, use ntfs-3g and fuse
-  - for Windows, use ... Windows.
-
+  - for Windows and (relatively new) Linux, NTFS is natively supported. 
